@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Game Path</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <header>
+        <div class="header-container">
+            <h1 id="page-title">Game Path</h1>
+            <p>Descubra, pesquise e acompanhe seus jogos favoritos</p>
+        </div>
+    </header>
+
+    <form class="search-form" onsubmit="return false;">
+
+        <input type="text" id="search-bar" class="search-input" placeholder="Buscar jogos...">
+
+        <select id="filter-platform" class="filter-select">
+            <option value="">Todas as Plataformas</option>
+            <option value="4">PC</option>
+            <option value="187">PlayStation 5</option>
+            <option value="186">Xbox Series S/X</option>
+            <option value="7">Nintendo Switch</option>
+            <option value="1">Xbox One</option>
+            <option value="18">PlayStation 4</option>
+        </select>
+
+        <select id="filter-genre" class="filter-select">
+            <option value="">Todos os Gêneros</option>
+            <option value="4">RPG</option>
+            <option value="3">Aventura</option>
+            <option value="1">Corrida</option>
+            <option value="51">Terror</option>
+            <option value="10">Estratégia</option>
+            <option value="2">Tiro (Shooter)</option>
+            <option value="7">Puzzle</option>
+        </select>
+
+    </form>
+
+    <main class="container">
+
+        <div id="loading" style="display: none;">
+            <p>Carregando...</p>
+        </div>
+
+        <div id="games-grid">
+        </div>
+
+    </main>
+
+    <nav class="footer-nav">
+        <button id="btn-home" class="nav-button active" data-view="home">
+            <span>
+                <img src="assets/home (1).png" alt="explorar">
+            </span>
+        </button>
+        <button id="btn-library" class="nav-button" data-view="library">
+            <span>
+                <img src="assets/book-bookmark (1).png" alt="biblioteca">
+            </span>
+        </button>
+
+        <button id="btn-favorites" class="nav-button" data-view="favorites">
+            <span>
+                <img src="assets/star.png" alt="favoritos">
+            </span>
+        </button>
+    </nav>
+
+
+    <script src="main.js"></script>
+</body>
+</html>
